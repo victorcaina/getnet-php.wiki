@@ -1,9 +1,9 @@
 # Clientes
 
 ## Tópicos:
-* [Criando um novo cliente](https://github.com/victorcaina/getnet-php/wiki)
-* [Obtendo dados de um cliente cadastrado](https://github.com/victorcaina/getnet-php/wiki)
-* [Listando clientes cadastrados](https://github.com/victorcaina/getnet-php/wiki)
+* [Criando um novo cliente](https://github.com/victorcaina/getnet-php/wiki/Clientes#criando-um-novo-cliente)
+* [Obtendo dados de um cliente cadastrado](https://github.com/victorcaina/getnet-php/wiki/Clientes#obtendo-dados-de-um-cliente-cadastrado)
+* [Listando clientes cadastrados](https://github.com/victorcaina/getnet-php/wiki/Clientes#listando-clientes-cadastrados)
 
 ## Criando um novo cliente
 Você precisa se [autenticar](https://github.com/victorcaina/getnet-php/wiki/Autentica%C3%A7%C3%A3o) antes de tudo e também você vai precisar do Seller Id, depois disso você precisa criar o Seller Id dentro da integração desta forma:
