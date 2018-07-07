@@ -1,8 +1,8 @@
 # Transações
 
 ## Tópicos:
-* [Boleto](https://github.com/victorcaina/getnet-php/wiki/Transações)
-  * [Transação de boleto](https://github.com/victorcaina/getnet-php/wiki/Transações)
+* [Boleto](https://github.com/victorcaina/getnet-php/wiki/Transa%C3%A7%C3%B5es#boleto)
+  * [Transação de boleto](https://github.com/victorcaina/getnet-php/wiki/Transa%C3%A7%C3%B5es#transa%C3%A7%C3%A3o-de-boleto)
 * [Cartão de crédito](https://github.com/victorcaina/getnet-php/wiki/Transações)
   * [Transação de cartão de crédito](https://github.com/victorcaina/getnet-php/wiki/Transações)
 
@@ -33,3 +33,7 @@ Depois de setar as informações basicas, vamos mandar para a API da GetNet dest
 	$transacao = new GetNet_Payment($array_informacoes_basicas);
 	$transacao->charge('/boleto');
 ```
+
+## Cartão de Crédito
+
+### Transação de cartão de crédito
