@@ -15,6 +15,9 @@ include_once(dirname(__FILE__) . '/GetNet.php');
 * Recursos
   * [Autenticação](https://github.com/victorcaina/getnet-php/wiki/Autentica%C3%A7%C3%A3o)
   * [Transações](https://github.com/victorcaina/getnet-php/wiki/Transa%C3%A7%C3%B5es)
+  * [Cartões](https://github.com/victorcaina/getnet-php/wiki/)
+  * [Clientes](https://github.com/victorcaina/getnet-php/wiki/)
+  * [Tokenização](https://github.com/victorcaina/getnet-php/wiki/)
 
 # Documentação oficial
 Para mais informações sobre utilização consulte [https://api.getnet.com.br/v1/doc/api](https://api.getnet.com.br/v1/doc/api)
